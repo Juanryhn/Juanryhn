@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Juanryhn
-- 👀 I’m interested in Web Development, Machine Learning or AI
+- 👀 I’m interested in Web Development and Miniapps
 - 🌱 I’m currently learning ReactJS, NextJS
 - 💞️ I’m looking to collaborate on open project
 - 📫 You can email me for collaborate
